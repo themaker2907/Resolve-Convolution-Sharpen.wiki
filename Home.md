@@ -2,7 +2,7 @@
 
 **Credits:**
 
-Convolution matrix code:
+**Convolution matrix code:**
 
 https://github.com/capebulbs/ConvDCTL
 
