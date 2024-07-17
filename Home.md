@@ -30,5 +30,5 @@ If you enter a negative number, it does not blur the video. It applies an absolu
 
 # How to use this
 
-(Work in progress)
+Please take a look at the PDF listed in the code page, it contains a how to install guide, software documentation, and cross-comparisons/tests of this sharpening plugin
 
