@@ -32,3 +32,6 @@ If you enter a negative number, it does not blur the video. It applies an absolu
 
 Please take a look at the PDF listed in the code page, it contains a how to install guide, software documentation, and cross-comparisons/tests of this sharpening plugin
 
+# Known issues
+
+There is a thin white box surrounding the image (I believe this is only a couple pixels in width). 
